@@ -60,6 +60,8 @@
   .check { display:flex; gap:10px; align-items:flex-start; font-size:.88rem; margin-top:12px; }
   .check input { margin-top:3px; width:18px; height:18px; accent-color:var(--accent); }
   .check a { color:var(--accent); }
+  .privacy-nota { font-size:.8rem; color:#7a6a5c; margin:8px 0 0 28px; }
+  .privacy-nota a { color:var(--accent); }
   .paybtn { background:var(--accent); color:#fff; }
   .paybtn.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); }
   .paybtn:disabled { opacity:.5; cursor:default; }
@@ -123,6 +125,7 @@
     <input type="email" id="email" placeholder="Email (for your receipt)" autocomplete="email">
     <textarea id="note" placeholder="Notes or requests (optional): extras, arrival time…"></textarea>
     <label class="check"><input type="checkbox" id="accetto"> <span>I have read the <a href="https://domeahouseandspa.it/en/#condizioni" target="_blank" rel="noopener">booking and cancellation terms</a>.</span></label>
+    <p class="privacy-nota">We only use your details to manage your booking. <a href="https://domeahouseandspa.it/en/#privacy" target="_blank" rel="noopener">Privacy policy</a></p>
     <button class="btn paybtn" id="payAcconto" disabled>Pay the deposit</button>
     <button class="btn paybtn alt" id="payIntero" disabled>Pay the full stay</button>
     <p class="klarna">💳 Card, Apple Pay, Google Pay, PayPal, Satispay · also in <b>3 interest-free instalments</b> with Klarna (subject to approval).</p>
