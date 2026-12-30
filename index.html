@@ -438,6 +438,36 @@
   .lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(18,10,5,.4);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
   .lightbox .lb-prev{left:1rem}.lightbox .lb-next{right:1rem}
   @media(max-width:600px){.lightbox .lb-nav{top:auto;bottom:1.2rem;transform:none}}
+
+  /* il borgo */
+  .borgo{background:var(--paper)}
+  .borgo-intro{margin-bottom:clamp(2.5rem,6vw,4rem)}
+  .borgo-photo{margin:0;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(59,38,20,.2)}
+  .borgo-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .borgo-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.8rem 1.1rem .85rem;color:#fff;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;background:linear-gradient(transparent,rgba(24,14,8,.75))}
+  .borgo-h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,3.6vw,2.2rem);margin:2.6rem 0 1.2rem}
+  .borgo-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+  .borgo-grid>*{grid-column:span 2}
+  .borgo-grid>*:nth-last-child(2):nth-child(3n+1),.borgo-grid>*:last-child:nth-child(3n+2){grid-column:span 3}
+  @media(max-width:900px){.borgo-grid{grid-template-columns:1fr 1fr}.borgo-grid>*,.borgo-grid>*:nth-last-child(2):nth-child(3n+1),.borgo-grid>*:last-child:nth-child(3n+2){grid-column:auto}.borgo-grid>*:last-child:nth-child(odd){grid-column:1/-1}}
+  @media(max-width:560px){.borgo-grid{grid-template-columns:1fr}}
+  .borgo-card .tag{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--valley);font-weight:600;margin:0 0 .5rem}
+  .borgo-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.4rem 1.2rem;display:flex;flex-direction:column}
+  .borgo-card h3{font-family:var(--serif);font-size:1.45rem;font-weight:600;margin:0 0 .5rem;line-height:1.15}
+  .borgo-card p:not(.tag){font-weight:300;line-height:1.6;color:#4d3a2c;margin:0 0 .8rem;font-size:.98rem}
+  .borgo-card a{margin-top:auto;color:var(--tufo);font-weight:500;text-decoration:none;font-size:.9rem}
+  .borgo-card a:hover{text-decoration:underline}
+  .borgo-food{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1.5rem,5vw,4rem);margin-top:1rem;align-items:start}
+  .borgo-note{font-weight:300;line-height:1.7;color:#4d3a2c;margin:0}
+  .borgo-note a{color:var(--tufo);font-weight:500}
+  .borgo-list{list-style:none;padding:0;margin:2.6rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.2rem 1.6rem}
+  .borgo-list li{padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .borgo-list a{display:block;font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--ink);text-decoration:none}
+  .borgo-list a:hover{color:var(--tufo)}
+  .borgo-list span{font-size:.88rem;font-weight:300;color:var(--muted)}
+  .borgo-info{margin:2.4rem 0 0;padding:1.1rem 1.3rem;background:#f6efe4;border:1px solid var(--line);border-radius:14px;font-weight:300;line-height:1.6;color:#4d3a2c}
+  @media(max-width:840px){.borgo-food{grid-template-columns:1fr}.borgo-list{margin-top:0}}
+  @media(max-width:520px){.borgo-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -453,7 +483,15 @@
         <a href="#grotta">La Grotta Spa</a>
         <a href="#casa">La casa</a>
         <a href="#gallery">Foto</a>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd4">Il borgo</button>
+      <div class="dd-menu" id="dd4">
         <a href="#calcata">Calcata</a>
+        <a href="#borgo">Cosa vedere</a>
+        <a href="#dintorni">Natura e trekking</a>
+        <a href="#mangiare">Dove mangiare</a>
       </div>
     </div>
     <div class="dd">
@@ -787,6 +825,116 @@
       </figure>
     </div>
   </section>
+
+  <!-- IL BORGO -->
+  <section class="borgo" id="borgo">
+    <div class="wrap">
+      <div class="borgo-intro split reveal">
+        <div>
+          <p class="kicker">Il borgo</p>
+          <h2>Calcata, dove il tempo <em>rallenta</em></h2>
+          <div class="body-text">
+            <p>Calcata Vecchia sembra posata sulla rupe da una mano gentile: case di tufo strette l'una all'altra, il bosco tutto intorno e, in fondo alla valle, il fiume Treja che scorre piano.</p>
+            <p>Abbandonata a metà Novecento, è rinata grazie agli artisti che negli anni Settanta l'hanno scelta per vivere e creare. Oggi i vicoli si attraversano solo a piedi, tra botteghe, musica di strada, gatti al sole e scorci che si aprono all'improvviso sul verde.</p>
+            <p>La sera, quando i visitatori se ne vanno, il borgo torna silenzioso e resta tutto vostro: è il momento più bello per una passeggiata mano nella mano.</p>
+          </div>
+        </div>
+        <figure class="borgo-photo">
+          <img src="img/calcata-rupe.jpg" alt="Calcata Vecchia arroccata sulla rupe di tufo, circondata dai boschi della Valle del Treja" loading="lazy">
+          <figcaption>Calcata Vecchia sulla rupe</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="borgo-h3 reveal">Cosa vedere nel borgo</h3>
+      <div class="borgo-grid reveal">
+          <article class="borgo-card">
+            <p class="tag">Il borgo</p>
+            <h3>La porta e il Palazzo Baronale</h3>
+            <p>Si entra in Calcata da un'unica porta ad arco, sotto le mura merlate del Palazzo degli Anguillara: la sua torre domina il borgo da quasi mille anni.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Palazzo%20Baronale%20Anguillara%20Calcata" target="_blank" rel="noopener">Mappa →</a>
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Il borgo</p>
+            <h3>La chiesa del SS. Nome di Gesù</h3>
+            <p>Nella piazzetta principale, a una sola navata con il soffitto a capriate, custodisce all'ingresso una Madonna dipinta su tavola.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Chiesa%20del%20Santissimo%20Nome%20di%20Ges%C3%B9%20Calcata" target="_blank" rel="noopener">Mappa →</a>
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Il borgo</p>
+            <h3>Il Granarone</h3>
+            <p>L'antico granaio del 1632, oggi spazio di mostre ed eventi. Sotto Natale ospita il presepe artistico di Marijcke van der Maden.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Granarone%20Calcata" target="_blank" rel="noopener">Mappa →</a>
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Il borgo</p>
+            <h3>Botteghe e atelier</h3>
+            <p>Gallerie, artigiani e piccoli negozi tra i vicoli: dagli anni Settanta Calcata è il borgo degli artisti, e si sente in ogni angolo.</p>
+            
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Il borgo</p>
+            <h3>I belvedere sulla valle</h3>
+            <p>Dalla rupe lo sguardo si apre sul verde della Valle del Treja. Il momento migliore è il tramonto, quando il tufo diventa color miele.</p>
+            
+          </article>
+      </div>
+
+      <h3 class="borgo-h3 reveal" id="dintorni">Natura, trekking e dintorni</h3>
+      <div class="borgo-grid reveal">
+          <article class="borgo-card">
+            <p class="tag">Trekking</p>
+            <h3>Valle del Treja</h3>
+            <p>I sentieri del Parco regionale partono dal borgo e scendono nella valle, tra boschi, forre e il fiume. C'è un anello facile di circa 5,6 km (un'ora e mezza) e percorsi più lunghi verso Mazzano Romano e Monte Gelato.</p>
+            <a href="https://www.komoot.com/it-it/guide/164178/fantastici-trekking-e-escursioni-nei-dintorni-del-parco-regionale-valle-del-treja" target="_blank" rel="noopener">Vedi i percorsi →</a>
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Natura</p>
+            <h3>Cascate di Monte Gelato</h3>
+            <p>Una serie di salti d'acqua del Treja tra muschi e felci, con l'antico mulino accanto. Dal 1950 sono comparse in almeno 180 tra film e serie, da Rossellini a «Lo chiamavano Trinità». Qui non si fa il bagno: si guarda e si ascolta.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cascate%20di%20Monte%20Gelato%20Mazzano%20Romano" target="_blank" rel="noopener">Mappa →</a>
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Arte</p>
+            <h3>Opera Bosco – Museo di arte nella natura</h3>
+            <p>Un percorso di arte contemporanea immerso nel bosco della forra, con opere fatte solo di materiali naturali. A circa 2 km dal borgo; aperto la domenica e i festivi da fine marzo a metà dicembre, dalle 11 al tramonto. In settimana su prenotazione.</p>
+            <a href="http://www.operabosco.eu" target="_blank" rel="noopener">Sito del museo →</a>
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Storia</p>
+            <h3>Narce e Monte Li Santi</h3>
+            <p>Poco a sud di Calcata, i resti dell'antica città dei Falisci, il santuario di Monte Li Santi e le necropoli scavate nel tufo: un viaggio di quasi tremila anni.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Santuario%20di%20Monte%20Li%20Santi%20Mazzano%20Romano" target="_blank" rel="noopener">Mappa →</a>
+          </article>
+          <article class="borgo-card">
+            <p class="tag">Dintorni</p>
+            <h3>Mazzano Romano</h3>
+            <p>L'altro borgo del Parco, a pochi minuti: vicoli medievali e il punto di partenza per la traversata a piedi fino a Calcata.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mazzano%20Romano%20centro%20storico" target="_blank" rel="noopener">Mappa →</a>
+          </article>
+      </div>
+
+      <div class="borgo-food reveal" id="mangiare">
+        <div>
+          <h3 class="borgo-h3">Dove mangiare</h3>
+          <p class="borgo-note">Ristorantini e trattorie a pochi passi da Domea, tutti dentro il borgo. Nei weekend conviene prenotare. Se vuoi un consiglio per la serata, chiedi al team Domea su <a href="https://wa.me/393513449471" rel="noopener">WhatsApp</a>.</p>
+        </div>
+        <ul class="borgo-list">
+            <li><a href="https://www.google.com/maps/search/?api=1&query=La%20Piazzetta%20Calcata" target="_blank" rel="noopener">La Piazzetta</a><span>Via San Giovanni 47 · cucina della Tuscia</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=I%20Tre%20Monti%20da%20Adolfino%20Calcata" target="_blank" rel="noopener">I Tre Monti da Adolfino</a><span>Piazza Roma 11 · trattoria tipica</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=La%20Latteria%20del%20Gatto%20Nero%20Calcata" target="_blank" rel="noopener">La Latteria del Gatto Nero</a><span>tra i vicoli, atmosfera raccolta</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Il%20Caraponzolo%20Calcata" target="_blank" rel="noopener">Il Caraponzolo</a><span>cucina italiana</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Terra%20Mia%20Calcata" target="_blank" rel="noopener">Terra Mia</a><span>mediterranea, anche vegetariana</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Il%20Guazzabuglio%20Calcata" target="_blank" rel="noopener">Il Guazzabuglio</a><span>cucina italiana</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Osteria%20del%20Borgo%20Calcata" target="_blank" rel="noopener">Osteria del Borgo</a><span>piatti locali e pizza</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=La%20Grotta%20dei%20Germogli%20Calcata" target="_blank" rel="noopener">La Grotta dei Germogli</a><span>cucina vegana in una grotta</span></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=La%20Sala%20Calcata" target="_blank" rel="noopener">La Sala</a><span>pasticceria e sala da tè</span></li>
+        </ul>
+      </div>
+
+      <p class="borgo-info reveal"><strong>Come si arriva:</strong> il centro storico è pedonale. Si lascia l'auto nei parcheggi di Calcata Nuova (a pagamento nei festivi) e si sale a piedi in 10–15 minuti, attraversando il ponte con vista sulla valle.</p>
+    </div>
+  </section>
+
 
   <!-- DICONO DI NOI -->
   <section class="reviews" id="recensioni">
