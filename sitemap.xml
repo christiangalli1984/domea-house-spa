@@ -24,4 +24,16 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/prenota/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/prenota/"/>
   </url>
+  <url>
+    <loc>https://domeahouseandspa.it/day-spa/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/"/>
+  </url>
+  <url>
+    <loc>https://domeahouseandspa.it/en/day-spa/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/"/>
+  </url>
 </urlset>
