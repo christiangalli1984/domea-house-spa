@@ -48,4 +48,16 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/prenota/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/prenota/"/>
   </url>
+  <url>
+    <loc>https://domeahouseandspa.it/casa-con-spa-privata-roma-viterbo/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/casa-con-spa-privata-roma-viterbo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/house-with-private-spa-near-rome/"/>
+  </url>
+  <url>
+    <loc>https://domeahouseandspa.it/en/house-with-private-spa-near-rome/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/casa-con-spa-privata-roma-viterbo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/house-with-private-spa-near-rome/"/>
+  </url>
 </urlset>
