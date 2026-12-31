@@ -2,38 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://domeahouseandspa.it/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/"/>
   </url>
   <url>
     <loc>https://domeahouseandspa.it/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/"/>
   </url>
   <url>
     <loc>https://domeahouseandspa.it/prenota/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/prenota/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/prenota/"/>
   </url>
   <url>
     <loc>https://domeahouseandspa.it/en/prenota/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/prenota/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/prenota/"/>
   </url>
   <url>
     <loc>https://domeahouseandspa.it/day-spa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/"/>
   </url>
   <url>
     <loc>https://domeahouseandspa.it/en/day-spa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/"/>
+  </url>
+  <url>
+    <loc>https://domeahouseandspa.it/day-spa/prenota/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/prenota/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/prenota/"/>
+  </url>
+  <url>
+    <loc>https://domeahouseandspa.it/en/day-spa/prenota/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/prenota/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/prenota/"/>
   </url>
 </urlset>
