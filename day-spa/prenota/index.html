@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prenota la Day Spa — Domea House &amp; Spa · Calcata</title>
+<meta name="description" content="Prenota online la Day Spa privata nella grotta di Calcata: 4 ore per due persone da 120 €.">
+<link rel="canonical" href="https://domeahouseandspa.it/day-spa/prenota/">
+<link rel="alternate" hreflang="it" href="https://domeahouseandspa.it/day-spa/prenota/">
+<link rel="alternate" hreflang="en" href="https://domeahouseandspa.it/en/day-spa/prenota/">
+<link rel="alternate" hreflang="x-default" href="https://domeahouseandspa.it/day-spa/prenota/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Domea House &amp; Spa">
+<meta property="og:title" content="Prenota la Day Spa — Domea House &amp; Spa · Calcata">
+<meta property="og:description" content="Prenota online la Day Spa privata nella grotta di Calcata: 4 ore per due persone da 120 €.">
+<meta property="og:url" content="https://domeahouseandspa.it/day-spa/prenota/">
+<meta property="og:image" content="https://domeahouseandspa.it/anteprima-domea-spa.jpg">
+<style>
+  :root {
+    --bg: #faf7f2; --ink: #3a3430; --muted: #8a7f74;
+    --green: #3e5c38; --green-bg: #e6efe2; --red: #7c4a44; --red-bg: #efe2e2;
+    --accent: #5c7350; --card: #ffffff;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { font-family: Georgia, 'Times New Roman', serif; background: var(--bg); color: var(--ink); margin: 0; line-height: 1.5; }
+  .wrap { max-width: 480px; margin: 0 auto; padding: 16px 14px 48px; }
+  header { text-align: center; padding: 18px 0 4px; }
+  h1 { font-weight: normal; font-size: 1.55rem; margin: 0; letter-spacing: .02em; }
+  .tagline { color: var(--muted); font-style: italic; margin: 4px 0 0; font-size: .95rem; }
+  .sub { color: var(--muted); font-size: .85rem; }
+  .card { background: var(--card); border-radius: 16px; padding: 16px; margin-top: 14px; box-shadow: 0 1px 8px rgba(58,52,48,.07); }
+  .notice { background: #f3ede3; border-radius: 14px; padding: 14px 16px; margin-top: 14px; font-size: .92rem; }
+  .notice b { font-weight: normal; color: var(--accent); }
+  .legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: .8rem; color: var(--muted); margin: 2px 0 10px; justify-content: center; }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .dot { width: 11px; height: 11px; border-radius: 4px; display: inline-block; }
+  .nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .nav h3 { font-weight: normal; font-size: 1.1rem; margin: 0; text-transform: capitalize; }
+  .nav button { width: 46px; height: 46px; border: 0; border-radius: 12px; background: var(--green-bg); color: var(--green); font-size: 1.4rem; cursor: pointer; font-family: inherit; }
+  .nav button:disabled { opacity: .3; cursor: default; }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+  .dow { text-align: center; font-size: .68rem; color: var(--muted); text-transform: uppercase; padding: 2px 0; }
+  .day { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 1.05rem; background: var(--green-bg); color: var(--green); cursor: pointer; user-select: none; }
+  .day.empty { background: transparent; cursor: default; }
+  .day.busy { background: var(--red-bg); color: var(--red); text-decoration: line-through; cursor: not-allowed; }
+  .day.sel { background: var(--accent); color: #fff; }
+  .day.inrange { background: #cddcc5; color: var(--green); }
+  .pick { margin-top: 12px; font-size: .95rem; min-height: 1.4em; text-align: center; }
+  .pick b { font-weight: normal; color: var(--accent); }
+  .btn { display: block; width: 100%; text-align: center; margin-top: 12px; padding: 15px; border: 0; border-radius: 12px; font-family: inherit; font-size: 1.05rem; text-decoration: none; cursor: pointer; }
+  .wa { background: var(--accent); color: #fff; width: fit-content; margin: 12px auto 0; padding: 10px 22px; font-size: .95rem; border-radius: 10px; }
+  .pay { background: var(--accent); color: #fff; width: fit-content; margin: 12px auto 0; padding: 10px 22px; font-size: .95rem; border-radius: 10px; }
+  .step { display:none; }
+  .step.on { display:block; }
+  .row { display:flex; align-items:center; justify-content:space-between; padding:10px 0; border-bottom:1px solid #eee5d8; }
+  .row:last-child { border-bottom:0; }
+  .row small { display:block; color:var(--muted); font-size:.78rem; }
+  .stepper { display:flex; align-items:center; gap:10px; }
+  .stepper button { width:40px; height:40px; border:0; border-radius:10px; background:var(--green-bg); color:var(--green); font-size:1.3rem; cursor:pointer; font-family:inherit; }
+  .stepper button:disabled { opacity:.3; cursor:default; }
+  .stepper output { min-width:1.4em; text-align:center; font-size:1.1rem; }
+  .price { margin-top:6px; }
+  .price .r { display:flex; justify-content:space-between; font-size:.93rem; padding:3px 0; }
+  .price .r.muted { color:var(--muted); font-size:.85rem; }
+  .price .r.tot { font-size:1.15rem; border-top:1px solid #eee5d8; margin-top:6px; padding-top:8px; }
+  .price .r.disc { color:var(--green); }
+  h4 { font-weight:normal; font-size:1.05rem; margin:0 0 6px; }
+  input[type=text], input[type=tel], input[type=email], textarea { width:100%; font-family:inherit; font-size:1rem; padding:12px; border:1px solid #e2d8ca; border-radius:10px; background:#fffdf9; margin-top:8px; color:var(--ink); }
+  textarea { min-height:70px; resize:vertical; }
+  .check { display:flex; gap:10px; align-items:flex-start; font-size:.88rem; margin-top:12px; }
+  .check input { margin-top:3px; width:18px; height:18px; accent-color:var(--accent); }
+  .check a { color:var(--accent); }
+  .privacy-nota { font-size:.8rem; color:#7a6a5c; margin:8px 0 0 28px; }
+  .privacy-nota a { color:var(--accent); }
+  .paybtn { background:var(--accent); color:#fff; }
+  .paybtn.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); }
+  .paybtn:disabled { opacity:.5; cursor:default; }
+  .klarna { text-align:center; font-size:.85rem; color:var(--muted); margin-top:10px; }
+  .err { color:var(--red); font-size:.9rem; text-align:center; margin-top:10px; min-height:1.2em; }
+  .ok { background:var(--green-bg); color:var(--green); border-radius:14px; padding:16px; margin-top:14px; text-align:center; }
+  .link { background:none; border:0; color:var(--muted); text-decoration:underline; font-family:inherit; font-size:.9rem; cursor:pointer; display:block; margin:10px auto 0; }
+  footer { text-align: center; color: var(--muted); font-size: .82rem; margin-top: 30px; font-style: italic; }
+  .credit { font-style: normal; font-size: .72rem; letter-spacing: .04em; margin: 12px 0 0; opacity: .7; }
+  .loading { text-align: center; color: var(--muted); padding: 26px 0; }
+  .lang { text-align:center; margin:6px 0 0; font-size:.85rem; }
+  .lang a { color: var(--accent); }
+  .opz { display:flex; width:100%; align-items:center; justify-content:space-between; gap:12px; text-align:left; font-family:inherit; font-size:1rem; padding:13px 14px; margin-top:8px; border:1px solid transparent; border-radius:12px; background:var(--green-bg); color:var(--green); cursor:pointer; }
+  .opz small { font-size:.82rem; }
+  .opz small { display:block; color:var(--muted); margin-top:2px; }
+  .opz[aria-pressed=true] { background:var(--accent); color:#fff; }
+  .opz[aria-pressed=true] small { color:#fff; }
+  button:focus-visible, a:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+  .stepper { flex-shrink:0; margin-left:12px; }
+  button.day { border:0; padding:0; font-family:inherit; width:100%; }
+  .day.free { background:var(--accent); color:#fff; }
+  .day.ask { background:#fff; border:1px solid var(--accent); }
+  .day.off { background:transparent; color:#b9afa3; cursor:default; }
+  .day.sel, .day.free.sel, .day.ask.sel { background:var(--ink); color:#fff; border-color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><a href="/day-spa/" style="color:inherit;text-decoration:none">Domea House &amp; Spa</a></h1>
+    <p class="lang"><a href="/en/day-spa/prenota/" hreflang="en" lang="en">English</a></p>
+  </header>
+  <div class="notice">🛁 <b>Quattro ore nella Grotta Spa, solo per voi, senza pernottare.</b> Dalle 14:00 alle 18:00. Da lunedì a giovedì prenoti e paghi online; venerdì, domenica e festivi sono su richiesta.</div>
+  <div id="esito" role="status"></div>
+  <div class="card">
+    <h4>Scegli il giorno</h4>
+    <div class="nav"><button id="prima" aria-label="Mese precedente" disabled>‹</button><h3 id="mese" aria-live="polite">&nbsp;</h3><button id="dopo" aria-label="Mese successivo" disabled>›</button></div>
+    <div class="legend"><span><i class="dot" style="background:var(--accent)"></i> prenoti online</span><span><i class="dot" style="background:#fff;border:1px solid var(--accent)"></i> su richiesta</span><span><i class="dot" style="background:var(--red-bg)"></i> occupato</span></div>
+    <div id="giorni"><p class="loading">Carico il calendario…</p></div>
+    <p class="pick" id="pick" role="status"></p>
+    <a class="btn wa" id="waBtn" rel="noopener"></a>
+  </div>
+  <div class="card step" id="stepOpzione">
+    <h4>Cosa preferite?</h4>
+    <div id="opzioni"></div>
+    <div class="row" style="margin-top:8px"><span>Quante persone?<small>massimo 4 · ogni persona oltre le prime due +60 €</small></span><span class="stepper"><button id="meno" aria-label="Una persona in meno">−</button><output id="o_persone">2</output><button id="piu" aria-label="Una persona in più">+</button></span></div>
+  </div>
+  <div class="card step" id="stepPrezzo"><h4>Riepilogo</h4><div class="price" id="prezzo"></div>
+    <div id="chiedi" style="display:none"><a class="btn paybtn" id="chiediBtn" rel="noopener">Invia la richiesta su WhatsApp</a></div>
+  </div>
+  <div class="card step" id="stepDati">
+    <h4>I tuoi dati</h4>
+    <input type="text" id="nome" placeholder="Nome e cognome" aria-label="Nome e cognome" autocomplete="name">
+    <input type="tel" id="telefono" placeholder="Telefono (WhatsApp)" aria-label="Telefono (WhatsApp)" autocomplete="tel">
+    <input type="email" id="email" placeholder="Email (per la ricevuta)" aria-label="Email (per la ricevuta)" autocomplete="email">
+    <textarea id="note" placeholder="Note o richieste (facoltativo)" aria-label="Note o richieste (facoltativo)"></textarea>
+    <label class="check"><input type="checkbox" id="accetto"> <span>Ho letto le <a href="/#condizioni" target="_blank" rel="noopener">condizioni</a>. <span id="termini"></span></span></label>
+    <p class="privacy-nota">Usiamo i tuoi dati solo per gestire la prenotazione. <a href="/#privacy" target="_blank" rel="noopener">Informativa privacy</a></p>
+    <button class="btn paybtn" id="paga" disabled>Paga e prenota</button>
+    <p class="err" id="err" role="alert"></p>
+  </div>
+  <p class="sub" style="text-align:center;margin-top:18px">Vuoi fermarti a dormire? <a href="/prenota/" style="color:var(--accent)">Prenota un soggiorno</a></p>
+  <footer>«Se sei off line vuol dire che stai vivendo.»<br>Via Rupe Maggiore 23, Calcata Vecchia (VT)</footer>
+</div>
+<script>
+const API = "https://uhdtgmuydnttsicsihyw.supabase.co/functions/v1/dayuse";
+const LINGUA = "it", LOCALE = "it-IT";
+const T = {"free": "prenotabile online", "ask": "su richiesta", "tap": "Tocca il giorno che preferisci.", "pickOn": "14:00–18:00, prenotabile online", "pickAsk": "su richiesta", "totAsk": "Totale", "askNote": "Non paghi ora: ti confermiamo giorno e orario su WhatsApp.", "waFull": "Ciao! Vorrei fare la Day Spa {d}: {o}, {p}, totale {t}. È possibile?", "vicino": "So che per una data così vicina la prenotazione non si può spostare e, se cancello, mi viene rimborsato il 50%.", "lontano": "Posso cancellare o spostare gratis fino a {l}. Dopo, la data non si può spostare e, se cancello, mi viene rimborsato il 50%.", "dow": ["lun", "mar", "mer", "gio", "ven", "sab", "dom"], "wa": "Chiedi un altro giorno o orario su WhatsApp", "waGen": "Ciao! Vorrei fare la Day Spa. Quali giorni e orari sono disponibili?", "two": "per 2 persone", "spaD": "Vasca, doccia cromoterapica, area relax. Accappatoi, ciabattine e tisane inclusi.", "camD": "Come sopra, più la camera per riposare. Non comprende la notte.", "extra": "{n} in più", "hours": "ore", "p1": "persona", "pn": "persone", "tot": "Totale, da pagare ora", "pay": "Paga e prenota", "gone": "Questo giorno è appena stato prenotato. Scegline un altro.", "err": "Il pagamento non si è aperto. Riprova o scrivici su WhatsApp.", "off": "Connessione assente. Riprova tra poco.", "calErr": "Calendario momentaneamente non disponibile. Riprova tra poco o scrivici su WhatsApp.", "ok": "🎉 <b>Pagamento ricevuto, la Day Spa è prenotata!</b><br>Riceverai la ricevuta via email e il team Domea ti scriverà su WhatsApp con le informazioni per l'arrivo. Porta solo il costume.", "ko": "Pagamento non completato: il giorno non è stato prenotato. Puoi riprovare quando vuoi.", "nomi": {"spa": "Day Spa", "camera": "Day Spa con camera a baldacchino"}};
+const $ = (id) => document.getElementById(id);
+const wa = (t) => "https://wa.me/393513449471?text=" + encodeURIComponent(t);
+const euro = (n) => LINGUA === "en" ? "€" + n : n + " €";
+const data = (iso) => new Date(iso + "T12:00:00").toLocaleDateString(LOCALE, { weekday: "long", day: "numeric", month: "long" });
+let D = null, giorno = null, opzione = "spa", persone = 2, mesi = [], mese = 0;
+
+$("waBtn").textContent = T.wa; $("waBtn").href = wa(T.waGen); $("pick").textContent = T.tap;
+
+async function carica() {
+  try {
+    const res = await fetch(API, { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    D = await res.json();
+  } catch (e) { $("giorni").innerHTML = '<p class="loading">' + T.calErr + "</p>"; return; }
+  if (!D.giorni.some((g) => g.data === giorno && (g.stato === "libero" || g.stato === "su_richiesta"))) giorno = null;
+  mesi = [...new Set(D.giorni.map((g) => g.data.slice(0, 7)))];
+  disegna();
+}
+
+function disegna() {
+  const chiave = mesi[mese], lista = D.giorni.filter((g) => g.data.startsWith(chiave));
+  $("mese").textContent = new Date(chiave + "-01T12:00:00").toLocaleDateString(LOCALE, { month: "long", year: "numeric" });
+  $("prima").disabled = mese === 0; $("dopo").disabled = mese === mesi.length - 1;
+  const box = $("giorni"); box.className = "grid"; box.innerHTML = "";
+  T.dow.forEach((d) => { const e = document.createElement("div"); e.className = "dow"; e.textContent = d; box.appendChild(e); });
+  const vuoti = (new Date(lista[0].data + "T12:00:00").getDay() + 6) % 7;
+  for (let i = 0; i < vuoti; i++) box.appendChild(document.createElement("div"));
+  lista.forEach((g) => {
+    const si = g.stato === "libero" || g.stato === "su_richiesta";
+    const el = document.createElement(si ? "button" : "div");
+    el.className = "day " + ({ libero: "free", su_richiesta: "ask", occupato: "busy", non_disponibile: "off" })[g.stato] + (g.data === giorno ? " sel" : "");
+    el.textContent = Number(g.data.slice(8));
+    el.dataset.date = g.data;
+    if (si) {
+      el.setAttribute("aria-label", data(g.data) + ", " + (g.stato === "libero" ? T.free : T.ask));
+      el.setAttribute("aria-pressed", g.data === giorno);
+      el.onclick = () => { giorno = g.data; disegna(); $("stepOpzione").scrollIntoView({ behavior: "smooth", block: "start" }); };
+    }
+    box.appendChild(el);
+  });
+  const scelto = D.giorni.find((g) => g.data === giorno), online = scelto && scelto.stato === "libero";
+  $("pick").textContent = !scelto ? T.tap : online ? data(giorno) + " · " + T.pickOn : data(giorno) + " · " + T.pickAsk;
+  $("waBtn").style.display = scelto ? "none" : "";
+  ["stepOpzione", "stepPrezzo"].forEach((id) => $(id).classList.toggle("on", Boolean(scelto)));
+  $("stepDati").classList.toggle("on", Boolean(online));
+  $("chiedi").style.display = scelto && !online ? "" : "none";
+  if (!scelto) return;
+  const o = $("opzioni"); o.innerHTML = "";
+  ["spa", "camera"].forEach((k) => {
+    const b = document.createElement("button"); b.className = "opz"; b.setAttribute("aria-pressed", k === opzione);
+    b.innerHTML = "<span></span><strong></strong>";
+    b.firstChild.textContent = T.nomi[k];
+    const s = document.createElement("small"); s.textContent = k === "spa" ? T.spaD : T.camD; b.firstChild.appendChild(s);
+    b.lastChild.textContent = euro(D.opzioni[k].prezzo); b.lastChild.style.whiteSpace = "nowrap";
+    b.onclick = () => { opzione = k; disegna(); };
+    o.appendChild(b);
+  });
+  $("o_persone").textContent = persone;
+  $("meno").disabled = persone <= 1; $("piu").disabled = persone >= D.maxPersone;
+  const extra = Math.max(0, persone - 2), base = D.opzioni[opzione].prezzo, tot = base + extra * D.personaExtra;
+  const riga = (a, b, c) => '<div class="r ' + c + '"><span>' + a + "</span><span>" + b + "</span></div>";
+  $("prezzo").innerHTML = riga(data(giorno) + " · " + T.hours + " " + D.orario, "", "") +
+    riga(T.nomi[opzione] + " · " + T.two, euro(base), "muted") +
+    (extra ? riga(T.extra.replace("{n}", extra + " " + (extra === 1 ? T.p1 : T.pn)), euro(extra * D.personaExtra), "muted") : "") +
+    riga(online ? T.tot : T.totAsk, euro(tot), "tot") + (online ? "" : '<p class="sub" style="margin:8px 0 0">' + T.askNote + "</p>");
+  $("chiediBtn").href = wa(T.waFull.replace("{d}", data(giorno)).replace("{o}", T.nomi[opzione]).replace("{p}", persone + " " + (persone === 1 ? T.p1 : T.pn)).replace("{t}", euro(tot)));
+  // Condizioni del sito: gratis fino a 14 giorni prima, 7 se si prenota con meno di 14 giorni di anticipo.
+  const ms = 86400000, g0 = Date.parse(giorno), oggi = Date.parse(D.giorni[0].data) - ms, anticipo = Math.round((g0 - oggi) / ms);
+  const limite = anticipo >= 14 ? 14 : anticipo >= 7 ? 7 : 0;
+  $("termini").textContent = limite ? T.lontano.replace("{l}", data(new Date(g0 - limite * ms).toISOString().slice(0, 10))) : T.vicino;
+  $("paga").textContent = T.pay + " · " + euro(tot);
+  abilita();
+}
+
+$("prima").onclick = () => { mese--; disegna(); };
+$("dopo").onclick = () => { mese++; disegna(); };
+$("meno").onclick = () => { persone--; disegna(); };
+$("piu").onclick = () => { persone++; disegna(); };
+function abilita() {
+  $("paga").disabled = !(giorno && $("nome").value.trim().length >= 2 && $("telefono").value.replace(/\D/g, "").length >= 6 && $("accetto").checked);
+}
+["nome", "telefono"].forEach((id) => $(id).addEventListener("input", abilita));
+$("accetto").addEventListener("change", abilita);
+
+$("paga").onclick = async () => {
+  $("err").textContent = ""; $("paga").disabled = true;
+  try {
+    const res = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
+      giorno, opzione, persone, nome: $("nome").value, telefono: $("telefono").value, email: $("email").value, note: $("note").value, lingua: LINGUA }) });
+    const r = await res.json();
+    if (res.ok && r.url) { location.href = r.url; return; }
+    if (r.error === "non_disponibile" || r.error === "giorno_su_richiesta") {
+      $("esito").innerHTML = '<div class="notice">' + T.gone + "</div>"; await carica(); scrollTo(0, 0); return;
+    }
+    $("err").textContent = T.err;
+  } catch (e) { $("err").textContent = T.off; }
+  abilita();
+};
+
+const esito = new URLSearchParams(location.search).get("prenotazione");
+if (esito === "ok") $("esito").innerHTML = '<div class="ok">' + T.ok + "</div>";
+else if (esito === "annullata") $("esito").innerHTML = '<div class="notice">' + T.ko + "</div>";
+carica();
+</script>
+</body>
+</html>
